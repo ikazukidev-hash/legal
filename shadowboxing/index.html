@@ -15,63 +15,86 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective: December 5, 2026<br>App: Corner Call (a shadow boxing combo caller and round timer)</p>
+<p class="meta">Effective: December 6, 2026 · Last updated: December 6, 2026<br>App: Corner Call: Shadow Boxing</p>
 
-<p>Corner Call (the "App") is provided by KAZUKI SAWASHIMA (the "Developer"). The App calls out boxing combos, runs a round timer and keeps a log of your sessions on your iPhone. Your sessions, settings and combos stay on your device. The Developer does not receive them. The only information that leaves your device is the usage statistics and purchase information described below.</p>
+<p>Corner Call (the "App") is provided by KAZUKI SAWASHIMA (the "Developer"). The App calls out boxing combos, runs a round timer and keeps a log of your sessions on your iPhone. Your sessions, settings and combos stay on your iPhone and are not sent to the Developer. The only information that leaves your iPhone is the usage statistics and purchase information described below.</p>
 
-<h2>Information stored on your device</h2>
-<p>Your sessions (date and time, rounds, round time, the number of punches called, the combo sets and pace you used), your settings and the combos you build are stored in the App's private storage on your iPhone. The App has no way to send this information to the Developer or to anyone else. The App does not create an account and does not use iCloud Drive or CloudKit.</p>
+<h2>Information stored on your iPhone</h2>
+<p>Your sessions (date and time, rounds, round time, the number of punches called, the combo sets and pace you used), your settings and the combos you build are stored in the App's private storage on your iPhone. The App does not create an account and does not use iCloud Drive or CloudKit.</p>
 
 <h2>Camera, microphone and location</h2>
-<p>The App does not use the camera, the microphone or your location. It does not record or analyze video or audio. Call outs are spoken with the voices built into your iPhone, on your device.</p>
+<p>The App does not use the camera, the microphone or your location. It does not record or analyze video or audio. Call outs are spoken on your iPhone with the voices built into iOS.</p>
 
 <h2>Apple Health</h2>
-<p>Only if you turn on "Save sessions to Apple Health" in Settings, the App saves each finished session to the Health app as a boxing workout with its start and end time. It does not write calories and does not read any data from Health. This is off by default. Information written to Health is not sent to the Developer, to analytics services, or to any other third party, and is never used for advertising or marketing. You can review and delete Health data, and change the App's permission, in the Health app.</p>
+<p>This is off by default. If you turn on "Save sessions to Apple Health" in Settings, the App saves each session with at least one minute of round time to the Health app as a boxing workout, with its start and end time and an internal session ID (so the same session is not saved twice). It does not write calories and does not read any data from Health. Information written to Health is not sent to the Developer, to analytics services or to any other third party, and is never used for advertising or marketing. You can review and delete it, and change the App's permission, in the Health app.</p>
 
 <h2>Usage statistics</h2>
-<p>To find and fix what is hard to use, the App sends usage statistics. This is on by default. You can turn it off at any time in Settings &gt; "Share usage statistics", and the App works the same either way. Nothing is sent from development builds, simulators or automated tests, and test installs (TestFlight and the purchase sandbox) are skipped when the App can detect them.</p>
+<p>To find and fix what is hard to use, the App sends usage statistics. This is on by default. You can turn it off at any time in Settings &gt; "Share usage statistics", and the App works the same either way. Nothing is sent from development builds, simulators or automated tests, and test installs (TestFlight and the purchase sandbox) are not counted when the App can detect them.</p>
 <ul>
-<li>What is sent: the app name, the name of the action, the app version, the date and time it was sent, and a random ID created on your device. Actions are: opened the app, started a session, finished a session, showed the Corner Call Pro screen, and purchased (which plan).</li>
-<li>What is never sent: your combos, rounds, round times, the number of punches called, the dates of your sessions, Health data, your name, email address, advertising identifier (IDFA), device identifiers, or location.</li>
-<li>Where it is sent: a server run by the Developer (m.kurabedoki.com), which stores the date and the items above but not your IP address, and the analytics service PostHog (us.i.posthog.com). Like any internet request, PostHog receives your IP address when the App sends to it; the App asks PostHog not to look up a location from it, and the Developer does not use it to identify you.</li>
-<li>The random ID is used only to count actions from the same device. It is not matched with other apps or other companies' data and is not used for tracking or advertising.</li>
+<li>What is sent: the app name, the name of the action, the app version, the date and time, and a random ID that the App creates on your iPhone. The actions are: opened the App, started a session, finished a session, showed the Corner Call Pro screen, and made a purchase (with the plan: yearly, monthly or lifetime). The first time the App is opened and the first time the Pro screen is shown are also counted once. When you turn statistics off, one last "turned off" action is sent, and then nothing more.</li>
+<li>What is never sent: your combos, rounds, round times, the number of punches called, the dates of your sessions, Health data, your name, email address, contacts, location, the advertising identifier (IDFA), or hardware and vendor identifiers such as the IDFV or serial number.</li>
+<li>The random ID is not created from anything on your iPhone and is not linked to you. In the App Store privacy details it is listed as a "Device ID". It is used only to count actions from the same installation. It is not combined with data from other apps or companies and is not used for tracking or advertising.</li>
 </ul>
 
-<h2>Device backups</h2>
-<p>The App does not save your sessions to any cloud on its own. Depending on your iPhone settings, app data may be included in your iCloud or computer backups of the device. Deleting sessions or the App does not remove past device backups or workouts written to Health. Manage those where they are stored.</p>
+<h2>Where your information goes</h2>
+<ul>
+<li>The Developer's counting server (m.kurabedoki.com, run on Cloudflare): it stores daily counts of each action. To count how many people come back after 1, 7 and 30 days, it also stores a one-way salted hash of the random ID with the first and last day it was seen. It does not store the random ID itself or your IP address.</li>
+<li>PostHog, Inc. (United States, us.i.posthog.com): receives the usage statistics above. Like any internet service, it receives your IP address when the App connects; the App asks PostHog not to look up a location from it, and the Developer does not use it to identify you.</li>
+<li>RevenueCat, Inc. (United States): manages purchases. It processes your purchase history, an anonymous user ID assigned by RevenueCat and subscription dates, to confirm purchases and turn on Pro. Like any internet service, it receives your IP address when the App connects. Apple processes payment; the Developer never receives your card number.</li>
+</ul>
+<p>Your information is therefore processed in the United States. See <a href="https://posthog.com/privacy">PostHog's privacy policy</a> and <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>. The Developer requires these service providers to protect the information they receive to a standard equivalent to this policy.</p>
 
-<h2>Purchases</h2>
-<p>Corner Call Pro is sold through App Store in-app purchase. Apple processes payment; the Developer never receives or stores your card number. Purchases are managed with RevenueCat, which processes your purchase history, an anonymous user ID assigned by RevenueCat, and subscription expiration dates to confirm purchases, provide features, and understand purchase status.</p>
+<h2>Retention and deletion</h2>
+<ul>
+<li>On your iPhone (sessions, settings, combos and the random ID): deleted when you delete the App. Deleting a session in the Log removes it from the App. A new random ID is created if you reinstall, and it is not linked to the old one.</li>
+<li>Counting server: daily counts are kept as totals. Each hashed ID is deleted 400 days after the last day it was seen.</li>
+<li>PostHog (actions and the random ID): kept as long as needed to review usage statistics, and deleted on request.</li>
+<li>RevenueCat (purchase records): kept as long as needed to confirm purchases and for accounting, and deleted on request where the law allows.</li>
+<li>Apple Health and device backups: workouts written to Health stay in Health until you delete them there. Depending on your iPhone settings, App data may be included in iCloud or computer backups of the device. Deleting the App does not remove those; manage them where they are stored.</li>
+</ul>
 
-<h2>Contacting us</h2>
-<p>If you email us, we use your email address, your message and any attachments only to respond.</p>
+<h2>Your choices and requests</h2>
+<p>You can turn off usage statistics and Apple Health at any time in Settings, and delete the App at any time. To ask for access to or deletion of information held by the Developer or its service providers, write to the address at the end of this page. Because the random ID is not linked to a person, the Developer may be unable to find the records of a specific device.</p>
+
+<h2>Legal bases and your rights (EU and UK)</h2>
+<p>We process usage statistics on the basis of our legitimate interest in finding and fixing problems in the App, and purchase records to perform our contract with you (providing Pro). If you are in the EU or UK, you can ask us for access to, correction or deletion of information we hold, and you can object to the use of usage statistics (you can also turn them off in Settings). Information is transferred to the United States under the safeguards our service providers offer, such as the Standard Contractual Clauses. You may also complain to your local data protection authority, such as the Data Protection Commission in Ireland or the Information Commissioner's Office in the UK.</p>
 
 <h2>Children</h2>
-<p>The App is not directed to children under 13, and the Developer does not knowingly collect personal information from children.</p>
+<p>The App is not directed to children under 13 (or under the age of digital consent where you live, such as 16 in Ireland). The App does not ask for names or contact details. If you believe a child has sent us personal information, contact us and we will delete it.</p>
+
+<h2>No sale of personal information</h2>
+<p>We do not sell or share personal information for advertising.</p>
 
 <h2>Changes to this policy</h2>
-<p>If features or the handling of information change, this page will be updated. Contact details are at the end of this page.</p>
+<p>If features or the handling of information change, this page will be updated and the "Last updated" date above will change. Contact details are at the end of this page.</p>
 
 <h1>Terms of Use</h1>
-<p class="meta">Effective: December 5, 2026</p>
+<p class="meta">Effective: December 6, 2026</p>
 
 <h2>What the App is</h2>
-<p>The App is a training timer that calls out combos. It does not watch you, count the punches you throw, or check your technique. It is not a medical device and does not give medical, fitness or injury advice. Boxing training is strenuous. Train within your limits, make sure you have enough space, and talk to a doctor before you start if you have a health condition. If you feel pain, dizziness or shortness of breath beyond normal exertion, stop.</p>
+<p>The App is a training timer that calls out combos. It does not watch you, count the punches you throw or check your technique. It is not a medical device and does not give personalized medical, fitness or injury advice. Boxing training is strenuous. Train within your limits, make sure you have enough space around you, and talk to a doctor before you start if you have a health condition. If you feel pain, dizziness or shortness of breath beyond normal exertion, stop.</p>
 
 <h2>Corner Call Pro</h2>
 <ul>
-<li>Corner Call Pro adds: the Defense, Body shots, Footwork and Kicks combo sets and mixing sets in one session, My combos, bag finishers, and month-by-month totals. Starting a session, the round timer, call outs by number or name, the Fundamentals combo set, the log and Apple Health are free.</li>
-<li>Plans: yearly and monthly auto-renewing subscriptions, and a one-time lifetime purchase. Prices and billing periods are shown in the App before you buy. If a free trial is offered, the date it ends and the amount you will be charged are shown before you start it.</li>
-<li>Subscriptions renew automatically unless auto-renew is turned off at least 24 hours before the end of the current period. Payment is charged to your Apple Account. You can manage or cancel subscriptions at any time in Settings &gt; your name &gt; Subscriptions on your iPhone.</li>
-<li>Refunds are handled by Apple under Apple's policies.</li>
+<li>What Pro adds: the Defense, Body shots, Footwork and Kicks combo sets and mixing sets in one session, My combos, bag finishers, and month-by-month totals. These stay free: starting a session, the round timer, call outs by number or name, the Fundamentals combo set, the log and Apple Health.</li>
+<li>Plans: yearly and monthly auto-renewing subscriptions, and a one-time lifetime purchase. Prices and billing periods are shown in the App before you buy.</li>
+<li>Free trial: the yearly plan includes a free trial for eligible new subscribers. The App shows the date the trial ends and the price before you start it. The trial turns into a paid yearly subscription unless you cancel at least 24 hours before it ends.</li>
+<li>Renewal: subscriptions renew automatically at the price shown unless you cancel at least 24 hours before the end of the current period. Payment is charged to your Apple Account when you confirm the purchase, or when a free trial ends, and renewals are charged within the 24 hours before the period ends.</li>
+<li>Cancelling: manage or cancel at any time in iPhone Settings &gt; your name &gt; Subscriptions. Deleting the App does not cancel a subscription. After you cancel, Pro stays on until the end of the period you have paid for.</li>
+<li>Lifetime: one payment that turns on Pro for your Apple Account for as long as the App is offered on the App Store. It does not renew.</li>
+<li>Restoring: on a new or reset iPhone, tap "Restore Purchases" in Settings or on the Pro screen.</li>
+<li>Refunds for amounts already paid are handled by Apple under Apple's policies.</li>
 <li>The standard Apple Licensed Application End User License Agreement also applies: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
 </ul>
 
-<h2>Disclaimer</h2>
-<p>Except in cases of intent or gross negligence, the Developer is not liable for damages arising from use of the App. Nothing in these terms limits liability that cannot be limited under the law that applies to you. Your sessions are stored only on your device and can be lost with device failure, a new device, or deleting the App.</p>
+<h2>Disclaimer and liability</h2>
+<p>To the extent permitted by law, the App is provided as is. The Developer is liable for damages caused by its willful misconduct or gross negligence. For damages caused by the Developer's ordinary negligence, other than death or personal injury, liability is limited to the amount you have paid for Pro. Nothing in these terms excludes or limits liability for death or personal injury caused by negligence, or for fraud, or any rights you have under consumer law that cannot be excluded, such as the consumer guarantees under the Australian Consumer Law. Your sessions are stored only on your iPhone and can be lost with device failure, a new device or deleting the App.</p>
+
+<h2>Governing law</h2>
+<p>These terms are governed by the laws of Japan. This does not take away the protection of mandatory consumer laws of the country where you live.</p>
 
 <h2>Changes to these terms</h2>
-<p>These terms may change. Changes take effect when posted on this page.</p>
+<p>When these terms change, the Developer will post the changes and their effective date on this page before they take effect. Changes do not affect a subscription period you have already paid for.</p>
 
 <h2>Contact</h2>
 <p>Developer: KAZUKI SAWASHIMA<br>Email: <a href="mailto:kzk110pon@icloud.com">kzk110pon@icloud.com</a></p>
