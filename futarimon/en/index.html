@@ -16,7 +16,7 @@
 </head>
 <body>
 <h1>Open Together Privacy Policy and Terms of Use</h1>
-<p class="meta">Effective December 5, 2026<br>App: Open Together (Japanese name: ふたりの一問). A daily question app where two people each answer one question and open the answers together.<br><a href="../">日本語</a></p>
+<p class="meta">Effective December 5, 2026<br>Last updated: December 5, 2026<br>App: Open Together (Japanese name: ふたりの一問). A daily question app where two people each answer one question and open the answers together.<br><a href="../">日本語</a></p>
 
 <h2>Privacy Policy</h2>
 <p>Open Together (the "App") is provided by KAZUKI SAWASHIMA (the "Developer"). It shows two people one question a day, and each answer opens only after both have answered. Your answer text and names are never sent to the Developer's servers. The only information that leaves your devices, other than what you share with your partner through iCloud, is the usage and purchase information described below.</p>
@@ -27,10 +27,10 @@
 <h3>Connecting with your partner's iPhone (iCloud)</h3>
 <p>If you use "Invite Your Partner", the App creates a private space for this App in the inviter's iCloud (Apple CloudKit) and shares it with the one person who accepts the invitation link. Only the two of you can join this space.</p>
 <ul>
-  <li>What is stored in the shared space: both people's answers and the time they were written, both people's names, the date you started, the language of the questions, and whether each of you has PRO (the subscription's expiry date, or a flag for the one-time purchase).</li>
+  <li>What is stored in the shared space: both people's answers and the time they were written, both people's names, the date you started, the language of the questions, whether each of you has PRO (the subscription's expiry date, or a flag for the one-time purchase) and when that changed, and an identifier iCloud assigns to each of you. Your own answers are all of your answers so far, including ones you wrote before connecting.</li>
   <li>The space lives in Apple's iCloud. The Developer cannot read it and does not operate a server for it. Apple's own privacy policy applies to iCloud.</li>
   <li>The App hides your partner's answer on screen until you have answered. In iCloud itself, both of you can read everything in the shared space.</li>
-  <li>Disconnecting: if the person who invited disconnects, the shared space is deleted and the invitation link stops working. If the person who joined disconnects, they leave the space. Past answers stay on each person's own iPhone.</li>
+  <li>Disconnecting: if the person who invited disconnects, the shared space is deleted and the invitation link stops working. If the person who joined disconnects, they leave the space, and their answers stay in the inviter's iCloud until the inviter's App next syncs, and are then deleted with the space. After you disconnect, your partner's answers no longer appear in the App; your own answers and your partner's answers already saved on your iPhone stay there until you delete the App.</li>
   <li>If you use "Use This iPhone Together" or "Start Solo", iCloud is not used.</li>
 </ul>
 
@@ -38,19 +38,19 @@
 <ul>
   <li>Daily reminder: a local notification scheduled on your iPhone at the time you choose. It contains the first part of that day's question. It is not sent to any server.</li>
   <li>Partner notifications: when your partner's answer is saved to the shared space, iCloud sends a silent push to your iPhone through Apple's push service. The App then shows a local notification, such as "Sam answered today's question. Your turn." The notification never contains the answer text. The Developer does not receive your push token.</li>
-  <li>The App asks for permission once, after your first answer. You can change it any time in iOS Settings.</li>
+  <li>The App asks for permission once, after your first answer. You can turn off the daily reminder and partner notifications any time in iOS Settings.</li>
 </ul>
 
 <h3>Widgets</h3>
 <p>The Home Screen and Lock Screen widgets show today's question, whether each of you has answered, your streak and your partner's display name. The saved summary also holds the questions for the next few days so the widget can change at midnight without opening the App. This summary is saved in storage shared between the App and its widget on your iPhone (an App Group). It does not include any answer text and is not sent anywhere.</p>
 
 <h3>Usage statistics</h3>
-<p>To find and fix things that are hard to use, the App sends usage information to an aggregation server operated by the Developer (m.kurabedoki.com) and to the analytics service PostHog. This is on by default. A notice is shown on first launch. If you turn off "Share Usage Stats" in Settings, nothing is sent afterwards. Turning it off does not change any feature.</p>
+<p>To find and fix things that are hard to use, the App sends usage information to the analytics service PostHog (PostHog, Inc., United States) and to an aggregation server operated by the Developer (m.kurabedoki.com). This is on by default, and a notice is shown on first launch. If you turn off "Share Usage Stats" in Settings, nothing is sent afterwards, except one record saying you turned it off, sent just before. Turning it off does not change any feature. Communication with RevenueCat for purchases is separate from this setting.</p>
 <ul>
-  <li>What is sent: the app name; the name of an action (app opened, answered, answer opened, both answered, connection type chosen, invitation created, invitation joined, partner joined, partner's answer received, theme opened, purchase screen shown, purchase, restore, free trial started, rating prompt requested, streak bridged, notification opened, stats turned off); the connection type (two iPhones, one iPhone or solo); the place where the purchase screen or an invitation was opened; the app version; the date and time; and a random ID generated on your iPhone.</li>
+  <li>What is sent: the app name; the name of an action (app opened, answered, answer opened, both answered, connection type chosen, invitation created, invitation joined, partner joined, partner's answer received, theme opened, purchase screen shown, purchase, restore, free trial started, rating prompt requested, answered a missed day later, notification opened, stats turned off); the connection type (two iPhones, one iPhone or solo); the place where the purchase screen, an invitation or the connection choice was opened; the app version; the date and time; and a random ID generated on your iPhone.</li>
   <li>What is not sent: question content, your answer text or choices, names, e-mail address, advertising identifier (IDFA) and location.</li>
 </ul>
-<p>The random ID is used only to count actions from the same iPhone together. It is not combined with data from other apps or companies. The App turns off PostHog's IP-based location lookup. The App does not track you across other companies' apps and websites. Nothing is sent from the Developer's own devices, debug builds or TestFlight.</p>
+<p>The random ID is used only to count actions from the same iPhone together. It is not combined with data from other apps or companies. The App sends PostHog an instruction to turn off its IP-based location lookup. The aggregation server receives only two actions (app opened and purchase screen shown), with the app name, action name and app version; it receives no ID or time and stores only daily counts. The App does not track you across other companies' apps and websites. Nothing is sent from the Developer's own devices, debug builds or TestFlight.</p>
 
 <h3>Purchase information</h3>
 <p>PRO uses In-App Purchase on the App Store. Apple processes payment, and the Developer never receives your card number. The App checks purchases on your iPhone with Apple's StoreKit. To manage subscriptions and to see sales figures, the App also sends information to RevenueCat, Inc. (United States) when it opens: an anonymous app user ID generated by the service, the identifier for vendor (IDFV), the device type, OS, app and SDK versions, and region and currency settings. For purchases it sends the product purchased, its status and dates, and the Apple transaction information. This is separate from the usage statistics setting. Answer text and names are not sent. RevenueCat's privacy policy applies to that data.</p>
@@ -58,8 +58,30 @@
 <h3>Information you send when you contact us</h3>
 <p>If you e-mail the Developer, your e-mail address and message are used only to reply.</p>
 
+<h3>Where your data goes</h3>
+<p>Usage information goes to PostHog, Inc. (United States, us.i.posthog.com) and purchase information goes to RevenueCat, Inc. (United States). Your information is therefore sent to and processed in the United States and possibly other countries. See <a href="https://posthog.com/privacy">PostHog's privacy policy</a> and <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>. We require our service providers to protect the information they receive to an equivalent standard.</p>
+
+<h3>Retention and deletion</h3>
+<ul>
+  <li>On your iPhone (answers, names, settings, the random statistics ID): stored in the App's private storage and deleted when you delete the App. A new random ID is created if you reinstall, and it is not linked to the old one.</li>
+  <li>iCloud shared space: deleted when you tap "Disconnect". Deleting the App alone leaves it in iCloud, so disconnect first. Otherwise remove it in iOS Settings &gt; your name &gt; iCloud &gt; Manage Storage.</li>
+  <li>PostHog (action records and the random ID): the Developer cannot link the ID to a person. Kept as long as needed to review usage statistics, and deleted on request.</li>
+  <li>Aggregation server: stores only daily counts. It holds no ID or per-device record.</li>
+  <li>RevenueCat (purchase records): kept as long as needed to confirm sales, and deleted on request.</li>
+</ul>
+<p>You can stop usage statistics at any time with "Share Usage Stats" in Settings. To request deletion, write to the address below.</p>
+
 <h3>Your choices</h3>
 <p>You can turn off usage statistics and notifications, disconnect from your partner and delete the App at any time. To ask about information held by the Developer, write to the address below.</p>
+
+<h3>Legal bases and your rights (EU and UK)</h3>
+<p>We process usage statistics on the basis of our legitimate interests in finding and fixing problems, and purchase records to perform our contract with you (providing PRO). If you are in the EU or UK, you can ask us to give you access to, delete or correct information we hold, and you can object to our use of usage statistics (you can also turn them off in Settings). You may also complain to your local data protection authority. Write to the address below to make a request. Because the Developer cannot link the random ID to a person, we may be unable to find records for a specific device.</p>
+
+<h3>Children</h3>
+<p>The App is not directed to children under 13 (or under 16 in the EU and other places where that is the age of digital consent).</p>
+
+<h3>No sale of personal information</h3>
+<p>We do not sell or share personal information.</p>
 
 <h2>Terms of Use</h2>
 <h3>What the App does</h3>
@@ -70,7 +92,7 @@
   <li>Name: Open Together PRO (weekly, monthly, yearly, or one-time).</li>
   <li>Content: six themes of questions (90 questions), and answering a day you missed later. The first 3 questions of the theme "Things We Love" are free. When two people are connected, one person's PRO is available to both. The daily question, opening answers together, streaks, widgets, notifications and connecting two iPhones are available without PRO.</li>
   <li>Price and period: shown on the purchase screen in the App before you buy. The yearly plan includes a 7-day free trial for eligible new subscribers.</li>
-  <li>Weekly, monthly and yearly plans renew automatically unless you cancel at least 24 hours before the end of the current period. Payment is charged to your Apple Account at confirmation of purchase, or when a free trial ends. Any unused part of a free trial is forfeited when you purchase a subscription. You can manage or cancel in iOS Settings &gt; your name &gt; Subscriptions at any time.</li>
+  <li>Weekly, monthly and yearly plans renew automatically unless you cancel at least 24 hours before the end of the current period. A free trial turns into a paid subscription unless you cancel at least 24 hours before it ends. Payment is charged to your Apple Account at confirmation of purchase, or when a free trial ends. Any unused part of a free trial is forfeited when you purchase a subscription. You can manage or cancel in iOS Settings &gt; your name &gt; Subscriptions at any time.</li>
   <li>The one-time purchase does not renew.</li>
   <li>Refunds for amounts already paid follow Apple's policy.</li>
 </ul>
@@ -78,6 +100,9 @@
 
 <h3>Disclaimer</h3>
 <p>The App is provided as is. To the extent the law allows, the Developer is not liable for damages arising from your use of the App, except in cases of intent or gross negligence. Problems with iCloud or your partner's actions (such as stopping the sharing) may prevent your partner's answers from arriving.</p>
+
+<h3>Governing law</h3>
+<p>These terms are governed by the laws of Japan.</p>
 
 <h3>Changes</h3>
 <p>These terms may change without notice. The changed terms take effect when posted on this page.</p>
