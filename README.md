@@ -4,4 +4,5 @@ KAZUKI SAWASHIMAが提供する各アプリ（推しコレ・にょきっと・�
 GitHub Pagesがmainブランチから配信するレガシーな素のHTMLビルドで、ビルド手順やフレームワークは無い: https://ikazukidev-hash.github.io/legal/
 アプリを追加するときは、既存アプリのディレクトリ（例: dekitabi/）をコピーし、`index.html`の構成（タイトル・プライバシーポリシー→利用規約の順・見出しの型）を保ったまま、アプリ名・課金内容・連絡先だけを書き換える。ルートの`index.html`と`support/index.html`にもリンクとアプリ名を追記する。
 変更はmainへのpush後、リポジトリ所有者本人の操作でGitHub Pagesに反映される。
+かぞえトークだけは、アプリの紹介ページ（`hanashitahi/about/`。できること・使い方・料金・よくある質問）も置いている。PROの価格を書いているので、価格・無料の範囲・LINEからの読み込みの手順を変える版では、同じ日にこのページも直す。App Storeへのリンクは計測つき（`ct=web_about`）で、よくある質問は本文と構造化データ（JSON-LD）の2か所に同じ文がある。
 いつもの段取り（`dayplan/`）だけは手で書かず、製品リポの `products/dayplan/tools/build-legal.mjs` がアプリ内のプライバシーポリシーと同じ本文から生成する。直すときは製品リポ側の元データを直して生成し直す。
