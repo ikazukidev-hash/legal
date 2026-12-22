@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>医療費ばこ｜家族の医療費と通院の交通費を記録する医療費控除のiPhoneアプリ</title>
+<meta name="description" content="医療費ばこは家族の医療費と通院の交通費を記録して、医療費控除の準備をするiPhone用のアプリです。その年に払った合計と、10万円まであと何円かがホームに出ます。記録と集計は無料で、件数も家族の人数も制限はありません。明細書に写すための一覧（PDF）と、国税庁の医療費集計フォームに合わせたExcelへの書き出しは有料です。">
+<link rel="canonical" href="https://ikazukidev-hash.github.io/legal/iryohi/about/">
+<meta name="apple-itunes-app" content="app-id=6823858302">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="医療費ばこ｜家族の医療費と通院の交通費を記録する医療費控除のiPhoneアプリ">
+<meta property="og:description" content="医療費ばこは家族の医療費と通院の交通費を記録して、医療費控除の準備をするiPhone用のアプリです。その年に払った合計と、10万円まであと何円かがホームに出ます。記録と集計は無料で、件数も家族の人数も制限はありません。明細書に写すための一覧（PDF）と、国税庁の医療費集計フォームに合わせたExcelへの書き出しは有料です。">
+<meta property="og:url" content="https://ikazukidev-hash.github.io/legal/iryohi/about/">
+<meta property="og:image" content="https://ikazukidev-hash.github.io/legal/iryohi/about/icon.png">
+<meta name="twitter:card" content="summary">
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.9;color:#222;max-width:720px;margin:0 auto;padding:2rem 1.25rem}
+  h1{font-size:1.4rem;border-bottom:2px solid #1F6377;padding-bottom:.5rem}
+  h2{font-size:1.1rem;margin-top:2rem;color:#124457}
+  a{color:#124457}
+  .meta{color:#666;font-size:.9rem}
+  .store{display:inline-block;background:#1F6377;color:#fff;font-weight:600;text-decoration:none;padding:.6rem 1.5rem;border-radius:8px}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:1.5rem 0;align-items:start}
+  .shots img{display:block;width:100%;height:auto;border:1px solid #ddd;border-radius:12px}
+  .eq{border-left:4px solid #1F6377;padding:.25rem 0 .25rem .9rem;font-weight:600}
+  dt{font-weight:600;margin-top:1rem}
+  dd{margin:.25rem 0 0 0}
+  @media (max-width:560px){.shots{grid-template-columns:repeat(3,62%);overflow-x:auto}}
+  @media (prefers-color-scheme: dark){body{background:#111;color:#ddd}h1,h2{color:#8CCBDD}h1{border-color:#1F6377}a{color:#8CCBDD}.meta{color:#999}.store{background:#8CCBDD;color:#111}.shots img{border-color:#333}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "医療費ばこ",
+  "description": "医療費ばこは家族の医療費と通院の交通費を記録して、医療費控除の準備をするiPhone用のアプリです。その年に払った合計と、10万円まであと何円かがホームに出ます。記録と集計は無料で、件数も家族の人数も制限はありません。明細書に写すための一覧（PDF）と、国税庁の医療費集計フォームに合わせたExcelへの書き出しは有料です。",
+  "url": "https://ikazukidev-hash.github.io/legal/iryohi/about/",
+  "image": "https://ikazukidev-hash.github.io/legal/iryohi/about/icon.png",
+  "screenshot": [
+    "https://ikazukidev-hash.github.io/legal/iryohi/about/shot-record.jpg",
+    "https://ikazukidev-hash.github.io/legal/iryohi/about/shot-summary.jpg",
+    "https://ikazukidev-hash.github.io/legal/iryohi/about/shot-pdf.jpg"
+  ],
+  "operatingSystem": "iOS 16.4以降",
+  "applicationCategory": "FinanceApplication",
+  "inLanguage": "ja",
+  "installUrl": "https://apps.apple.com/jp/app/id6823858302",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "KAZUKI SAWASHIMA"
+  }
+}
+</script>
+<script type="application/ld+json" id="faq-ld">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "家族の分もまとめて記録できますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "できます。家族は何人でも無料で追加でき、家族ごとの合計も出ます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "領収書を撮ると、金額が自動で入りますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "入りません。支払った額と支払先は手で入力します。前に使った病院や薬局なら、候補から選べます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "写真を残せば、領収書は捨ててもよいですか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "捨てずに保管してください。確定申告の期限などから5年間は、税務署が領収書の提示や提出を求めることがあります。医療費通知を申告書に付けた分の領収書は除きます（国税庁 No.1120 医療費を支払ったとき）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "通院の交通費には何を入れますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "電車代やバス代です。タクシー代は対象になりません（電車やバスを使えないときを除きます）。自家用車のガソリン代と駐車場代も対象になりません（国税庁 No.1122 医療費控除の対象となる医療費）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "医療費が10万円を超えないと、控除は受けられませんか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "その年の総所得金額等が200万円未満の人は、10万円以下でも受けられることがあります。補填される額を引いた医療費が、総所得金額等の5%を超えたときです。給与だけの人は、年収から給与所得控除を引いたあとの額（給与所得）で考えます（国税庁 総所得金額等）。医療費ばこに総所得金額等を入れると、10万円のラインが5%の額に変わります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "医療費のお知らせ（医療費通知）を読み込めますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "読み込めません。通知に載らない通院の交通費や、かぜ薬などの治療のために買った市販薬の代金は、医療費ばこに記録しておけます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "去年の分をあとからまとめて入れられますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "入れられます。ホームで去年に切り替えてから、1件ずつ記録します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "書き出したPDFは、そのまま提出できますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "提出する書類は別に必要です。このPDFは、医療費控除の明細書や確定申告書等作成コーナーに数字を写すときに使います。申告の内容は、確定申告書等作成コーナーか税務署でお確かめください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "確定申告書も作れますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "作れません。作れるのは、明細書に写すための一覧（PDF）と、国税庁の医療費集計フォームに合わせたExcel・CSVです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "セルフメディケーション税制に使えますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "対応していません。計算するのは通常の医療費控除だけです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "機種変更をしても記録は残りますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iPhoneのバックアップから移すと、記録も写真も新しいiPhoneに移ります。設定の「まるごと書き出す」で作ったファイルを、新しいiPhoneで読み込むこともできます（写真と通院の予定は入りません）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Androidでも使えますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使えません。iPhoneのアプリです。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<h1>医療費ばこ</h1>
+<p class="meta">最終更新日: 2026-12-23</p>
+
+<p>医療費ばこは家族の医療費と通院の交通費を記録して、医療費控除の準備をするiPhone用のアプリです。その年に払った医療費の合計と、10万円まであと何円かがホームに出ます。1年分をまとめて、医療費控除の明細書に写すための一覧（PDF）や、国税庁の医療費集計フォームに合わせたExcelに書き出せます。</p>
+
+<p><a class="store" href="https://apps.apple.com/jp/app/id6823858302?pt=129074259&amp;ct=web_about&amp;mt=8">App Storeでダウンロード</a></p>
+<p class="meta">ダウンロードは無料です。記録と集計は、件数も家族の人数も制限なく無料で使えます。PDFやExcelへの書き出しは有料です（<a href="#price">無料の範囲と価格</a>）。<br>対応はiPhoneです（iOS 16.4以降）。</p>
+
+<div class="shots">
+  <img src="shot-record.jpg" width="660" height="1434" alt="記録の画面。支払った額5,000円、医療を受けた人、支払先、区分（診療・治療、医薬品購入、通院の交通費など）を選んでいる">
+  <img src="shot-summary.jpg" width="660" height="1434" alt="集計の画面。支払った医療費から補填される金額と10万円を引いた、医療費控除の目安111,770円と、家族別の合計が出ている">
+  <img src="shot-pdf.jpg" width="660" height="934" alt="書き出したPDF「医療費控除の明細書に写す一覧」。医療を受けた人、支払先、区分、支払った額、補填される金額の列に、1年分の合計が並んでいる">
+</div>
+
+<h2>できること</h2>
+<ul>
+  <li>医療費の記録。支払った額と支払先を入れ、医療を受けた人と区分を選びます。前に使った病院や薬局は、候補から選べます</li>
+  <li>10万円までの残りの表示。あと何円かがホームに出て、10万円を超えると、超えた額に変わります</li>
+  <li>通院の交通費の記録。区分を「通院の交通費」にして片道の額を入れ、〈往復（×2）〉を押すと、2倍の額で記録します</li>
+  <li>年ごとの合計。家族、病院や薬局、区分ごとに出ます</li>
+  <li>保険金などで補填される額の記録。控除の目安はこの額を引いて計算します</li>
+  <li>領収書の写真の保存</li>
+  <li>通院の予定の通知。通知を許可すると、前日の20時に翌日の通院を、当日の20時に払った額の記録を知らせます</li>
+</ul>
+
+<h2>こんなときに使えます</h2>
+<ul>
+  <li>家族の医療費が10万円を超えそうか、年の途中で知りたいとき</li>
+  <li>通院の電車代やバス代を、医療費と一緒に残したいとき</li>
+  <li>確定申告の前に、家族ごと・病院ごとの合計を出したいとき</li>
+  <li>領収書の束を、明細書に写せる一覧にまとめたいとき</li>
+</ul>
+
+<h2 id="count">控除の目安の計算のしかた</h2>
+<p>医療費控除の額は次の式で計算します（上限は200万円）。</p>
+<p class="eq">1年間に支払った医療費 − 保険金などで補填される金額 − 10万円</p>
+<p>その年の総所得金額等が200万円未満の人は、10万円のかわりに総所得金額等の5%を引きます（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm">国税庁 No.1120 医療費を支払ったとき</a>）。</p>
+<p>申告する人が支払った分なら、生計を一にする家族の医療費も合わせて計算できます。家族が自分のお金で支払った分は入りません。別居していても、生活費や療養費をいつも送っている親や子は、生計を一にする家族に入ります（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180_qa.htm#q1">国税庁 「生計を一にする」の意義</a>）。</p>
+<p>医療費ばこの集計の画面には、支払った医療費、補填される金額、差し引いた金額、控除の目安が上から順に出ます。総所得金額等が200万円未満のときは、その額を入れると、10万円が5%の額に変わります。税額や還付される額は計算しません。</p>
+
+<h2 id="howto">使い方</h2>
+<ol>
+  <li>ホームの右上の〈記録する〉を押し、支払った額と支払先を入れます。</li>
+  <li>医療を受けた人と区分を選びます。電車代やバス代の区分は「通院の交通費」です。</li>
+  <li>〈保存〉を押すと、年の合計と10万円までの残りがホームで変わります。</li>
+  <li>年が明けて確定申告をするときは、ホームで前の年に切り替えてから「集計と明細書の書き出し」を開きます。PDF・Excel・CSVのどれかに書き出せます（書き出しは有料です）。</li>
+</ol>
+
+<h2 id="price">無料で使える範囲と有料の機能</h2>
+<p>次のものは無料で使えます。アプリの中に広告は出ません。</p>
+<ul>
+  <li>記録（件数の制限なし）</li>
+  <li>家族の追加（人数の制限なし）</li>
+  <li>年ごとの合計（家族、病院や薬局、区分ごと）</li>
+  <li>医療費控除の目安</li>
+  <li>通院の予定と通知</li>
+  <li>今年と去年の記録に付けた領収書の写真</li>
+  <li>記録をまるごと1つのファイルに書き出して、別のiPhoneで読み込む機能（写真と通院の予定は入りません）</li>
+</ul>
+<p>次のものは有料（PRO）です。</p>
+<ul>
+  <li>医療費控除の明細書に写すための一覧（PDF）</li>
+  <li>国税庁の医療費集計フォームに合わせたExcelと、同じ順に並べたCSV</li>
+  <li>一昨年以前の記録に付けた領収書の写真を見る機能と、写真を付ける機能（年が変わって一昨年の分になった写真も、見るにはPROが要ります。写真は端末に残ります）</li>
+</ul>
+<p>PROの価格は年額が2,400円、月額が300円です（日本のApp Store・税込・2026年12月時点）。年額は、対象の方は最初の7日間が無料です。無料の期間が終わる24時間前までに解約しないと、2,400円が請求されます。どちらも、期間が終わる24時間前までに解約しないと自動で更新されます。解約するときは、iPhoneの「設定」で自分の名前を押し、「サブスクリプション」を開きます。</p>
+
+<h2>データの扱い</h2>
+<p>記録と写真の保存先はiPhoneの中です。会員登録やログインはありません。アプリが、医療を受けた人の名前、支払先、金額、写真を外部のサーバーへ送ることはありません。</p>
+<p>アプリが外部へ送るのは、使い方の統計（操作の名前と日時、端末ごとのランダムなIDなど）と、購入の確認に使う情報、Appleの広告からこのアプリを入手したかどうかの情報です。あとの2つは、購入の画面を開いたときと、購入済みの端末でアプリを開いたときに送ります。使い方の統計は設定で止められます。送る項目と送り先の一覧は、<a href="../">プライバシーポリシー</a>にあります。</p>
+<p>iPhoneをiCloudやパソコンにバックアップしていると、記録と写真もその中に入ります。</p>
+
+<h2 id="faq">よくある質問</h2>
+<dl>
+  <dt>家族の分もまとめて記録できますか</dt>
+  <dd>できます。家族は何人でも無料で追加でき、家族ごとの合計も出ます。</dd>
+  <dt>領収書を撮ると、金額が自動で入りますか</dt>
+  <dd>入りません。支払った額と支払先は手で入力します。前に使った病院や薬局なら、候補から選べます。</dd>
+  <dt>写真を残せば、領収書は捨ててもよいですか</dt>
+  <dd>捨てずに保管してください。確定申告の期限などから5年間は、税務署が領収書の提示や提出を求めることがあります。医療費通知を申告書に付けた分の領収書は除きます（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm">国税庁 No.1120 医療費を支払ったとき</a>）。</dd>
+  <dt>通院の交通費には何を入れますか</dt>
+  <dd>電車代やバス代です。タクシー代は対象になりません（電車やバスを使えないときを除きます）。自家用車のガソリン代と駐車場代も対象になりません（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1122.htm">国税庁 No.1122 医療費控除の対象となる医療費</a>）。</dd>
+  <dt>医療費が10万円を超えないと、控除は受けられませんか</dt>
+  <dd>その年の総所得金額等が200万円未満の人は、10万円以下でも受けられることがあります。補填される額を引いた医療費が、総所得金額等の5%を超えたときです。給与だけの人は、年収から給与所得控除を引いたあとの額（給与所得）で考えます（<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/yogo/senmon.htm#word1">国税庁 総所得金額等</a>）。医療費ばこに総所得金額等を入れると、10万円のラインが5%の額に変わります。</dd>
+  <dt>医療費のお知らせ（医療費通知）を読み込めますか</dt>
+  <dd>読み込めません。通知に載らない通院の交通費や、かぜ薬などの治療のために買った市販薬の代金は、医療費ばこに記録しておけます。</dd>
+  <dt>去年の分をあとからまとめて入れられますか</dt>
+  <dd>入れられます。ホームで去年に切り替えてから、1件ずつ記録します。</dd>
+  <dt>書き出したPDFは、そのまま提出できますか</dt>
+  <dd>提出する書類は別に必要です。このPDFは、医療費控除の明細書や確定申告書等作成コーナーに数字を写すときに使います。申告の内容は、確定申告書等作成コーナーか税務署でお確かめください。</dd>
+  <dt>確定申告書も作れますか</dt>
+  <dd>作れません。作れるのは、明細書に写すための一覧（PDF）と、国税庁の医療費集計フォームに合わせたExcel・CSVです。</dd>
+  <dt>セルフメディケーション税制に使えますか</dt>
+  <dd>対応していません。計算するのは通常の医療費控除だけです。</dd>
+  <dt>機種変更をしても記録は残りますか</dt>
+  <dd>iPhoneのバックアップから移すと、記録も写真も新しいiPhoneに移ります。設定の「まるごと書き出す」で作ったファイルを、新しいiPhoneで読み込むこともできます（写真と通院の予定は入りません）。</dd>
+  <dt>Androidでも使えますか</dt>
+  <dd>使えません。iPhoneのアプリです。</dd>
+</dl>
+
+<p><a class="store" href="https://apps.apple.com/jp/app/id6823858302?pt=129074259&amp;ct=web_about&amp;mt=8">App Storeでダウンロード</a></p>
+
+<p><a href="../">プライバシーポリシー・利用規約</a>　｜　<a href="../../support/">サポート（お問い合わせ）</a></p>
+<p class="meta">医療費ばこは、国税庁が提供するアプリではありません。<br>開発者: KAZUKI SAWASHIMA</p>
+</body>
+</html>
