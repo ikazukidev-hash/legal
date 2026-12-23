@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>回収率ノート｜中央競馬と地方競馬の馬券の収支と回収率を記録するiPhoneアプリ</title>
+<meta name="description" content="回収率ノートは中央競馬と地方競馬で買った馬券の購入額と払戻額を記録して、収支と回収率を出すiPhone用のアプリです。今月と全期間の収支、競馬場ごと・券種ごとの回収率は無料で見られます。登録できる馬券の数に制限はありません。ボックス・流し・フォーメーションの点数は自動で計算します。クラスやコースごとの集計とCSVの書き出しは有料です。">
+<link rel="canonical" href="https://ikazukidev-hash.github.io/legal/kaishuritsu/about/">
+<meta name="apple-itunes-app" content="app-id=6810054672">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="回収率ノート｜中央競馬と地方競馬の馬券の収支と回収率を記録するiPhoneアプリ">
+<meta property="og:description" content="回収率ノートは中央競馬と地方競馬で買った馬券の購入額と払戻額を記録して、収支と回収率を出すiPhone用のアプリです。今月と全期間の収支、競馬場ごと・券種ごとの回収率は無料で見られます。登録できる馬券の数に制限はありません。ボックス・流し・フォーメーションの点数は自動で計算します。クラスやコースごとの集計とCSVの書き出しは有料です。">
+<meta property="og:url" content="https://ikazukidev-hash.github.io/legal/kaishuritsu/about/">
+<meta property="og:image" content="https://ikazukidev-hash.github.io/legal/kaishuritsu/about/icon.png">
+<meta name="twitter:card" content="summary">
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.9;color:#222;max-width:720px;margin:0 auto;padding:2rem 1.25rem}
+  h1{font-size:1.4rem;border-bottom:2px solid #0E6B4F;padding-bottom:.5rem}
+  h2{font-size:1.1rem;margin-top:2rem;color:#0E6B4F}
+  a{color:#0E6B4F}
+  .meta{color:#666;font-size:.9rem}
+  .store{display:inline-block;background:#0E6B4F;color:#fff;font-weight:600;text-decoration:none;padding:.6rem 1.5rem;border-radius:8px}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:1.5rem 0;align-items:start}
+  .shots img{display:block;width:100%;height:auto;border:1px solid #ddd;border-radius:12px}
+  .eq{border-left:4px solid #0E6B4F;padding:.25rem 0 .25rem .9rem;font-weight:600}
+  dt{font-weight:600;margin-top:1rem}
+  dd{margin:.25rem 0 0 0}
+  @media (max-width:560px){.shots{grid-template-columns:repeat(3,62%);overflow-x:auto}}
+  @media (prefers-color-scheme: dark){body{background:#111;color:#ddd}h1,h2{color:#7fd0b0}h1{border-color:#0E6B4F}a{color:#7fd0b0}.meta{color:#999}.store{background:#7fd0b0;color:#111}.shots img{border-color:#333}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "回収率ノート",
+  "description": "回収率ノートは中央競馬と地方競馬で買った馬券の購入額と払戻額を記録して、収支と回収率を出すiPhone用のアプリです。今月と全期間の収支、競馬場ごと・券種ごとの回収率は無料で見られます。登録できる馬券の数に制限はありません。ボックス・流し・フォーメーションの点数は自動で計算します。クラスやコースごとの集計とCSVの書き出しは有料です。",
+  "url": "https://ikazukidev-hash.github.io/legal/kaishuritsu/about/",
+  "image": "https://ikazukidev-hash.github.io/legal/kaishuritsu/about/icon.png",
+  "screenshot": [
+    "https://ikazukidev-hash.github.io/legal/kaishuritsu/about/shot-home.jpg",
+    "https://ikazukidev-hash.github.io/legal/kaishuritsu/about/shot-venue.jpg",
+    "https://ikazukidev-hash.github.io/legal/kaishuritsu/about/shot-edit.jpg"
+  ],
+  "operatingSystem": "iOS 17.0以降",
+  "applicationCategory": "SportsApplication",
+  "inLanguage": "ja",
+  "installUrl": "https://apps.apple.com/jp/app/id6810054672",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "KAZUKI SAWASHIMA"
+  }
+}
+</script>
+<script type="application/ld+json" id="faq-ld">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "地方競馬の馬券も記録できますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "できます。中央競馬の10場と、地方競馬の15場から選べます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "競馬場ごとの回収率は無料で見られますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "見られます。券種ごとの回収率も無料です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "同じレースで何枚も買ったときは、どう記録しますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1枚ずつ入れます。「同じレースにもう1枚」を押すと、日付と競馬場、レース番号が入った入力画面が開きます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ネット投票の履歴を自動で取り込めますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "取り込めません。馬券は自分で入力します。1行目に「日付」「購入額」「払戻額」の列名があるCSVファイルなら、まとめて取り込めます。形式が合わないファイルは取り込めません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "馬券の写真やQRコードを読み取れますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "読み取れません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "競艇や競輪にも使えますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使えません。選べるのは競馬場だけです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "予想や買い目の提案は出ますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "出ません。馬券の購入もできません。買った馬券を記録して集計するアプリです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "機種変更をしても記録は残りますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "設定の「バックアップを書き出す」で作ったファイルを、新しいiPhoneの「バックアップを読み込む」で開くと、馬券の記録が戻ります。予算や通知の設定は入りません。PROは「購入を復元する」で戻せます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Androidでも使えますか",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使えません。iPhoneのアプリです。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<h1>回収率ノート</h1>
+<p class="meta">最終更新日: 2026-12-23</p>
+
+<p>回収率ノートは中央競馬と地方競馬で買った馬券の購入額と払戻額を記録して、収支と回収率を出すiPhone用のアプリです。今月や全期間の収支のほか、競馬場ごと・券種ごとの回収率も分かります。ボックス・流し・フォーメーションは、頭数を入れると点数と購入額が自動で出ます。</p>
+
+<p><a class="store" href="https://apps.apple.com/jp/app/id6810054672?pt=129074259&amp;ct=web_about&amp;mt=8">App Storeでダウンロード</a></p>
+<p class="meta">ダウンロードは無料です。馬券の記録、競馬場ごと・券種ごとの集計、点数の計算は無料で使えます。クラスごとの集計などの一部の機能は有料（PRO）です（<a href="#price">無料の範囲と価格</a>）。<br>対応はiPhoneです（iOS 17.0以降）。</p>
+
+<div class="shots">
+  <img src="shot-home.jpg" width="660" height="1434" alt="最初の画面。今月の回収率112.5%、収支プラス1,540円と、購入額・払戻額・的中率、今週の重賞が出ている">
+  <img src="shot-venue.jpg" width="660" height="1434" alt="分析の画面。京都・東京・中山・阪神など競馬場ごとに、購入額、収支、回収率、的中数が並んでいる">
+  <img src="shot-edit.jpg" width="660" height="1434" alt="馬券を入れる画面。3連複のボックスを選び、5頭で10点、1点100円で購入額1,000円と計算されている">
+</div>
+<p class="meta">画面の数字は見本です。分析の画面は、PROを購入した状態で撮りました。</p>
+
+<h2>できること</h2>
+<ul>
+  <li>馬券の記録。日付、競馬場、レース番号、券種、買い方を選び、購入額と払戻額を入れます。まだ結果が出ていない馬券は「結果待ち」で残せます</li>
+  <li>点数と購入額の計算。ボックス、流し（軸1頭）、フォーメーションは、頭数を入れると点数が出ます。1点あたりの金額を入れると、購入額も出ます</li>
+  <li>収支と回収率の集計。今月、先月、今年、全期間を切り替えて見られます</li>
+  <li>競馬場ごと・券種ごとの集計。購入額、収支、回収率と、何枚中何枚当たったかが一覧に並びます</li>
+  <li>カレンダー。日ごとの収支が出ます</li>
+  <li>中央競馬の重賞の日程。「今週の重賞」に並ぶレースを押すと、日付・競馬場・レース名が入った入力画面が開きます</li>
+  <li>通知。許可すると、結果待ちの馬券があるときは夜8時に1回、払戻の入力を知らせます。馬券を入れた週は、日曜の夜8時に今週の回収率を知らせます。時刻は設定で変えられます</li>
+</ul>
+
+<h2 id="venue">記録できる競馬場と券種</h2>
+<ul>
+  <li>中央競馬の10場: 札幌、函館、福島、新潟、東京、中山、中京、京都、阪神、小倉</li>
+  <li>地方競馬の15場: 帯広、門別、盛岡、水沢、浦和、船橋、大井、川崎、金沢、笠松、名古屋、園田、姫路、高知、佐賀</li>
+  <li>券種: 単勝、複勝、枠連、馬連、ワイド、馬単、3連複、3連単、WIN5</li>
+</ul>
+
+<h2 id="count">回収率と的中率の計算のしかた</h2>
+<p class="eq">回収率 = 払戻額の合計 ÷ 購入額の合計 × 100</p>
+<p>1万円分の馬券を買って払戻が8,000円なら、回収率は80%です。</p>
+<p class="eq">的中率 = 当たった馬券の枚数 ÷ 結果が決まった馬券の枚数 × 100</p>
+<p>1回の入力を1枚と数えます。10点のボックスも1枚で、そのうち1点でも当たれば「当たった馬券」です。結果待ちの馬券は、払戻額を入れるまで回収率にも的中率にも入りません。</p>
+
+<h2 id="howto">使い方</h2>
+<ol>
+  <li>「馬券」の右上の「＋」を押し、日付、競馬場、レース番号を合わせます。</li>
+  <li>券種と買い方を選び、購入額を入れます。</li>
+  <li>結果が出ていれば払戻額を入れ、外れなら0円のまま「保存」を押します。レースの前なら「結果が出た」をオフにして保存します。</li>
+  <li>レースの前に保存した馬券は「結果待ち」に並びます。結果が決まったら、払戻額を入れて「確定」を押します。外れたときは「はずれ」を押します。</li>
+  <li>「分析」を開くと券種ごとの回収率が並びます。「競馬場」を押すと、競馬場ごとに切り替わります。</li>
+</ol>
+
+<h2 id="price">無料で使える範囲と有料の機能</h2>
+<p>次のものは無料で使えます。ほかの会社の広告は出ません。</p>
+<ul>
+  <li>馬券の記録（枚数の制限なし）</li>
+  <li>今月、先月、今年、全期間の収支と回収率</li>
+  <li>競馬場ごと・券種ごとの集計</li>
+  <li>点数と購入額の計算</li>
+  <li>カレンダーと通知</li>
+  <li>CSVファイルの取り込み</li>
+  <li>バックアップファイルの書き出しと読み込み</li>
+</ul>
+<p>次のものは有料（PRO）です。</p>
+<ul>
+  <li>クラス（G1、3勝、未勝利など）、コース（芝・ダートと距離）、買い方、オッズ帯、自分で付けたタグ、月、曜日ごとの集計</li>
+  <li>月ごとの収支と累計のグラフ</li>
+  <li>CSVファイルの書き出し</li>
+  <li>月の予算の設定</li>
+</ul>
+<p>PROの価格は買い切りが480円、月額が300円です（日本のApp Store・税込・2026年12月時点）。使える機能はどちらも同じで、2か月以上使うなら買い切りのほうが安くなります。月額は、更新日の24時間前までに解約しないと自動で更新されます。</p>
+
+<h2>データの扱い</h2>
+<p>馬券の記録の保存先はiPhoneの中です。会員登録やログインはありません。購入額、払戻額、買い目、メモ、競馬場を外部のサーバーへ送ることはありません。</p>
+<p>アプリが外部へ送るのは、使い方の統計（操作の名前と日時、選んだ券種と買い方、当たり外れ、端末ごとのランダムなIDなど）と、購入の確認のための情報です。購入の確認のための情報は、PROを買っていなくても送ります。使い方の統計ははじめからオンで、設定で止められます。送る項目と送り先の一覧は、<a href="../">プライバシーポリシー</a>にあります。</p>
+<p>iPhoneをiCloudやパソコンにバックアップしていると、馬券の記録もその中に入ります。</p>
+
+<h2 id="faq">よくある質問</h2>
+<dl>
+  <dt>地方競馬の馬券も記録できますか</dt>
+  <dd>できます。中央競馬の10場と、地方競馬の15場から選べます。</dd>
+  <dt>競馬場ごとの回収率は無料で見られますか</dt>
+  <dd>見られます。券種ごとの回収率も無料です。</dd>
+  <dt>同じレースで何枚も買ったときは、どう記録しますか</dt>
+  <dd>1枚ずつ入れます。「同じレースにもう1枚」を押すと、日付と競馬場、レース番号が入った入力画面が開きます。</dd>
+  <dt>ネット投票の履歴を自動で取り込めますか</dt>
+  <dd>取り込めません。馬券は自分で入力します。1行目に「日付」「購入額」「払戻額」の列名があるCSVファイルなら、まとめて取り込めます。形式が合わないファイルは取り込めません。</dd>
+  <dt>馬券の写真やQRコードを読み取れますか</dt>
+  <dd>読み取れません。</dd>
+  <dt>競艇や競輪にも使えますか</dt>
+  <dd>使えません。選べるのは競馬場だけです。</dd>
+  <dt>予想や買い目の提案は出ますか</dt>
+  <dd>出ません。馬券の購入もできません。買った馬券を記録して集計するアプリです。</dd>
+  <dt>機種変更をしても記録は残りますか</dt>
+  <dd>設定の「バックアップを書き出す」で作ったファイルを、新しいiPhoneの「バックアップを読み込む」で開くと、馬券の記録が戻ります。予算や通知の設定は入りません。PROは「購入を復元する」で戻せます。</dd>
+  <dt>Androidでも使えますか</dt>
+  <dd>使えません。iPhoneのアプリです。</dd>
+</dl>
+
+<p><a class="store" href="https://apps.apple.com/jp/app/id6810054672?pt=129074259&amp;ct=web_about&amp;mt=8">App Storeでダウンロード</a></p>
+
+<p><a href="../">プライバシーポリシー・利用規約</a>　｜　<a href="../../support/">サポート（お問い合わせ）</a></p>
+<p class="meta">回収率ノートは、JRA（日本中央競馬会）や地方競馬の主催者が提供するアプリではありません。馬券を買えるのは20歳からです。<br>開発者: KAZUKI SAWASHIMA</p>
+</body>
+</html>
