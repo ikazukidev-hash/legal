@@ -16,13 +16,13 @@
 <body>
 <p class="meta"><a href="../">日本語</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective: 2026-09-07<br>Last updated: 2026-12-10<br>App: Kaishuritsu (a profit and loss tracker for horse racing betting tickets)</p>
+<p class="meta">Effective: 2026-09-07<br>Last updated: 2026-12-26<br>App: Kaishuritsu (a profit and loss tracker for horse racing betting tickets)</p>
 
 <p>Kaishuritsu ("the App") is provided by KAZUKI SAWASHIMA ("the Developer"). It lets you record the purchase amounts and payouts of the horse racing betting tickets you bought yourself, and it calculates your profit and loss and your return rate. This policy explains how the App handles information.</p>
 
 <h2>Information we collect</h2>
 <p>The App has no account sign-up, and you can use it without registering your name or email address. The App shows no ads and does not obtain the advertising identifier. If you separately contact the Developer by email, the Developer receives your reply address and message and uses them to respond.</p>
-<p>Besides the "usage stats" described in the next section, the App communicates externally only to get in-app purchase prices, process purchases, and check purchase status (Apple's StoreKit and the purchase processing service RevenueCat).</p>
+<p>Besides the "usage stats" described in the next section, the App communicates externally only to get in-app purchase prices, process purchases, and check purchase status (Apple and the purchase processing service RevenueCat).</p>
 <p>Your betting ticket records and monthly budget are stored first in the App's private storage on your device. There is no feature that syncs your betting ticket records to the Developer's servers. Usage stats, communication for purchases, and exports and sharing that you do yourself are each handled as described below.</p>
 
 <h2>Usage stats</h2>
@@ -34,7 +34,7 @@
 <li>Tracking: none. The App does not use the advertising identifier (IDFA) and does not link this data with other companies' data</li>
 <li>Where it goes: the analytics service PostHog (PostHog, Inc.) and a counting server run by the Developer (m.kurabedoki.com). The counting server receives only the app name, the event name, and the App version; the random ID is not sent to it</li>
 <li>IP address: because of how internet connections work, each destination receives the IP address the request comes from, and PostHog may store it with the records. The App has turned off PostHog's feature that estimates location from IP addresses. The counting server does not store IP addresses. The App does not use your device's location (GPS)</li>
-<li>Retention: records sent to PostHog are kept according to PostHog's terms (according to PostHog, 1 year on free plans, 2 years on pay-as-you-go plans, and up to 7 years with some paid platform packages). The counting server keeps only daily counts</li>
+<li>Retention: records sent to PostHog are kept according to PostHog's terms (for up to 7 years). The counting server keeps only daily counts</li>
 </ul>
 <p>If you turn them off, nothing is sent after that (only when you turn them off in Settings, one event showing that they were turned off is sent just before they stop). Communication with RevenueCat to verify purchases is separate from this setting. Turning them off does not change which features you can use. In earlier versions that do not have "Send Usage Statistics," data is sent only if you agreed on the confirmation screen or with the switch in Settings.</p>
 
@@ -46,10 +46,10 @@
 <p>The App has a "Backup" feature that exports your data to a file (including importing from that exported file), CSV export for spreadsheets, and sharing of an image showing this month's profit and loss, return rate, and so on (a profit and loss card). All of these work only when you explicitly start them on screen, and you choose where to send them (mail, messaging apps, saving to Files, and so on) through your device's share sheet. The Developer never receives or views these files or images. When you import a CSV exported from another app, the App reads, within your device, the file you chose.</p>
 
 <h2>Notifications</h2>
-<p>"Waiting for results reminder" and "This week's return rate on Sunday night," under "Notifications" in Settings, are scheduled and shown on your device only if you allow notifications. Notifications do not show amounts or the contents of your tickets. The notification content and its scheduling stay on your device and are not sent to the Developer's servers or to any third party. You can turn each notification off with its own switch, and you can also change notification permission in your device's Settings.</p>
+<p>"Pending Bet Reminder" and "Weekly ROI on Sunday Night," under "Notifications" in Settings, are scheduled and shown on your device only if you allow notifications. Notifications do not show amounts or the contents of your tickets. The notification content and its scheduling stay on your device and are not sent to the Developer's servers or to any third party. You can turn each notification off with its own switch, and you can also change notification permission in your device's Settings.</p>
 
 <h2>Purchases</h2>
-<p>Purchases in the App (PRO: monthly and yearly auto-renewing subscriptions, and a one-time purchase) are provided through App Store in-app purchase (Apple's StoreKit) and the purchase processing service RevenueCat (RevenueCat, Inc.). In the App Store for Japan, PRO is offered as a one-time purchase (Lifetime) and a monthly subscription (Monthly). In the App Stores for all other countries and regions, PRO is offered as a yearly subscription (Yearly; a 7-day free trial may be included), a monthly subscription (Monthly), and a one-time purchase (Lifetime). Payment details such as card numbers are processed by Apple, and neither the Developer nor RevenueCat obtains or stores them. The App uses only your purchase status (whether you have purchased) to decide which features are available.</p>
+<p>Purchases in the App (PRO: monthly and yearly auto-renewing subscriptions, and a one-time purchase) are provided through App Store in-app purchase and the purchase processing service RevenueCat (RevenueCat, Inc.). In the App Store for Japan, PRO is offered as a one-time purchase (Lifetime) and a monthly subscription (Monthly). In the App Stores for all other countries and regions, PRO is offered as a yearly subscription (Yearly; a 7-day free trial may be included), a monthly subscription (Monthly), and a one-time purchase (Lifetime). Payment details such as card numbers are processed by Apple, and neither the Developer nor RevenueCat obtains or stores them. The App uses only your purchase status (whether you have purchased) to decide which features are available.</p>
 <p>The App communicates with RevenueCat from the time it starts, so information is sent even if you have not purchased PRO. The information sent to RevenueCat includes an automatically generated app user ID, the device identifier IDFV when available, the device type, OS, app, and SDK versions, and region and currency settings. For purchases and restores, the information handled includes the product identifier, the purchase date and time, transaction and receipt information, and purchase status. The current iOS tracking permission status is also sent, but the App has no feature that asks for that permission. Your betting ticket records, name, and email address are not sent. RevenueCat's handling follows its privacy policy (<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>).</p>
 
 <!-- uk-section:start -->
@@ -91,7 +91,7 @@
 <li>Price and length: shown on the purchase screen in the App and in the App Store (Monthly renews every 1 month and Yearly every 1 year; Yearly may include a 7-day free trial; Lifetime is a single payment and does not renew)</li>
 <li>Monthly and Yearly renew automatically unless auto-renew is turned off at least 24 hours before the end of the current period. If the Yearly plan has a free trial, the yearly price is charged when the trial ends; cancel at least 24 hours before it ends to avoid being charged. Payment is charged to your Apple Account. After purchase, you can manage or cancel at any time in Settings &gt; Apple Account &gt; Subscriptions on your device</li>
 <li>Lifetime is a single payment and does not renew automatically. Payment is charged to your Apple Account</li>
-<li>On a device signed in with the same Apple Account, you can restore your purchase with "Restore purchases" in the App</li>
+<li>On a device signed in with the same Apple Account, you can restore your purchase with "Restore Purchases" in the App</li>
 <li>Refunds for periods already paid follow Apple's policies</li>
 <li>If you purchased lifetime PRO earlier, you can keep using PRO without any additional payment. You can restore it with Restore purchases</li>
 </ul>
