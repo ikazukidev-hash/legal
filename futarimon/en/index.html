@@ -25,7 +25,7 @@
 <p>The App stores your answers (the question number, the choice you picked, the text you wrote and the time you wrote it), the names of you and your partner, the date you started, and your reminder time in the App's private storage on your iPhone. Deleting the App deletes this information from the iPhone.</p>
 
 <h3>Connecting with your partner's iPhone (iCloud)</h3>
-<p>If you use "Invite Your Partner", the App creates a private space for this App in the inviter's iCloud (Apple CloudKit) and shares it with the one person who accepts the invitation link. Only the two of you can join this space.</p>
+<p>If you use "Invite Your Partner", the App creates a private space for this App in the inviter's iCloud and shares it with the one person who accepts the invitation link. Only the two of you can join this space.</p>
 <ul>
   <li>What is stored in the shared space: both people's answers and the time they were written, both people's names, the date you started, the language of the questions, whether each of you has PRO (the subscription's expiry date, or a flag for the one-time purchase) and when that changed, and an identifier iCloud assigns to each of you. Your own answers are all of your answers so far, including ones you wrote before connecting.</li>
   <li>The space lives in Apple's iCloud. The Developer cannot read it and does not operate a server for it. Apple's own privacy policy applies to iCloud.</li>
@@ -42,7 +42,7 @@
 </ul>
 
 <h3>Widgets</h3>
-<p>The Home Screen and Lock Screen widgets show today's question, whether each of you has answered, your streak and your partner's display name. The saved summary also holds the questions for the next few days so the widget can change at midnight without opening the App. This summary is saved in storage shared between the App and its widget on your iPhone (an App Group). It does not include any answer text and is not sent anywhere.</p>
+<p>The Home Screen and Lock Screen widgets show today's question, whether each of you has answered, your streak and your partner's display name. The saved summary also holds the questions for the next few days so the widget can change at midnight without opening the App. This summary is saved on your iPhone, where only the App and its widget can read it. It does not include any answer text and is not sent anywhere.</p>
 
 <h3>Usage statistics</h3>
 <p>To find and fix things that are hard to use, the App sends usage information to the analytics service PostHog (PostHog, Inc., United States) and to an aggregation server operated by the Developer (m.kurabedoki.com). This is on by default, and a notice is shown on first launch. If you turn off "Share Usage Stats" in Settings, nothing is sent afterwards, except one record saying you turned it off, sent just before. Turning it off does not change any feature. Communication with RevenueCat for purchases is separate from this setting.</p>
@@ -50,10 +50,10 @@
   <li>What is sent: the app name; the name of an action (app opened, answered, answer opened, both answered, connection type chosen, invitation created, invitation joined, partner joined, partner's answer received, theme opened, purchase screen shown, purchase, restore, free trial started, rating prompt requested, answered a missed day later, notification opened, stats turned off); the connection type (two iPhones, one iPhone or solo); the place where the purchase screen, an invitation or the connection choice was opened; the app version; the date and time; and a random ID generated on your iPhone.</li>
   <li>What is not sent: question content, your answer text or choices, names, e-mail address, advertising identifier (IDFA) and location.</li>
 </ul>
-<p>The random ID is used only to count actions from the same iPhone together. It is not combined with data from other apps or companies. The App sends PostHog an instruction to turn off its IP-based location lookup. PostHog may store your IP address with the records. The aggregation server receives only two actions (app opened and purchase screen shown), with the app name, action name and app version; it receives no ID or time and stores only daily counts. The App does not track you across other companies' apps and websites. Nothing is sent from the Developer's own devices, debug builds or TestFlight.</p>
+<p>The random ID is used only to count actions from the same iPhone together. It is not combined with data from other apps or companies. The App sends PostHog an instruction to turn off its IP-based location lookup. PostHog may store your IP address with the records. The aggregation server receives only two actions (app opened and purchase screen shown), with the app name, action name and app version; it receives no ID or time and stores only daily counts. The App does not track you across other companies' apps and websites.</p>
 
 <h3>Purchase information</h3>
-<p>PRO uses In-App Purchase on the App Store. Apple processes payment, and the Developer never receives your card number. The App checks purchases on your iPhone with Apple's StoreKit. To manage subscriptions and to see sales figures, the App also sends information to RevenueCat, Inc. (United States) when it opens: an anonymous app user ID generated by the service, the identifier for vendor (IDFV), the device type, OS, app and SDK versions, and region and currency settings. For purchases it sends the product purchased, its status and dates, and the Apple transaction information. This is separate from the usage statistics setting. Answer text and names are not sent. RevenueCat's privacy policy applies to that data.</p>
+<p>PRO uses In-App Purchase on the App Store. Apple processes payment, and the Developer never receives your card number. The App checks purchases on your iPhone with Apple's purchase system. To manage subscriptions and to see sales figures, the App also sends information to RevenueCat, Inc. (United States) when it opens: an anonymous app user ID generated by the service, the identifier for vendor (IDFV), the device type, OS, app and SDK versions, and region and currency settings. For purchases it sends the product purchased, its status and dates, and the Apple transaction information. This is separate from the usage statistics setting. Answer text and names are not sent. RevenueCat's privacy policy applies to that data.</p>
 
 <h3>Information you send when you contact us</h3>
 <p>If you e-mail the Developer, your e-mail address and message are used only to reply.</p>
@@ -94,6 +94,7 @@
   <li>Price and period: shown on the purchase screen in the App before you buy. The yearly plan includes a 7-day free trial for eligible new subscribers.</li>
   <li>Weekly, monthly and yearly plans renew automatically unless you cancel at least 24 hours before the end of the current period. A free trial turns into a paid subscription unless you cancel at least 24 hours before it ends. Payment is charged to your Apple Account at confirmation of purchase, or when a free trial ends. Any unused part of a free trial is forfeited when you purchase a subscription. You can manage or cancel in iOS Settings &gt; your name &gt; Subscriptions at any time.</li>
   <li>The one-time purchase does not renew.</li>
+  <li>Restoring: on a new or reset iPhone, sign in with the same Apple Account and tap "Restore Purchases" on the purchase screen.</li>
   <li>Refunds for amounts already paid follow Apple's policy.</li>
 </ul>
 <p>The Apple standard End User License Agreement also applies: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
@@ -121,6 +122,6 @@
 </dl>
 
 <h2>Contact</h2>
-<p>Developer: KAZUKI SAWASHIMA<br>E-mail: <a href="mailto:kzk110pon@icloud.com">kzk110pon@icloud.com</a><br><a href="../../support/">Support</a></p>
+<p>Developer: KAZUKI SAWASHIMA<br>E-mail: <a href="mailto:kzk110pon@icloud.com">kzk110pon@icloud.com</a><br><a href="../../support/en/">Support</a></p>
 </body>
 </html>

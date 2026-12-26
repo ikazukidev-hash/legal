@@ -16,7 +16,7 @@
 </head>
 <body>
 <h1>Front Shelf: Privacy Policy and Terms of Use</h1>
-<p class="meta">Last updated: December 25, 2026<br>App: Front Shelf (food tracker for iPhone)</p>
+<p class="meta">Last updated: December 26, 2026<br>App: Front Shelf (food tracker for iPhone)</p>
 
 <h2>Privacy Policy</h2>
 <p>Front Shelf is an app by KAZUKI SAWASHIMA (“the developer”) that keeps track of the food you have and what to use soon. There is no account and no advertising. What you enter is saved on your iPhone, and it is not sent to the developer. The app does send usage statistics, which you can turn off. When you buy, Apple tells a service the developer uses. Both are described below.</p>
@@ -35,7 +35,7 @@
   <li>your shopping list, and what you checked off in it</li>
   <li>names you corrected or left out, so that the next receipt is read better. These can include words printed on a receipt</li>
   <li>settings, and a random ID that tells copies from two devices apart</li>
-  <li>your choice about usage statistics, the random ID they are counted with (not the ID above), and notes of what was already counted or is still to be counted, such as a purchase that waits for approval</li>
+  <li>your choice about usage statistics, the random ID they are counted with (not the ID above), and notes used to count each action only once</li>
   <li>recent safety copies of your foods, your lists and those names</li>
   <li>a small copy for the widget, with the names and dates of foods for the next 14 days. Only the app and its widget can read it</li>
   <li>if you press a button on a reminder after a restart, before you unlock your iPhone: your answer, without food names, until the app can save it</li>
@@ -61,13 +61,13 @@
 <p>To find and fix what is hard to use, the app sends usage statistics.</p>
 <p>Statistics are on by default, except in the European Union, the European Economic Area and the United Kingdom: if the region set on your device or the country of your App Store account is one of these, they are off until you turn them on. Once the app has found this, they stay off, even if the region or the country changes later, until you turn them on.</p>
 <p>In the EU, the EEA and the UK, statistics are sent only with your consent, which is given by turning them on and can be withdrawn at any time by turning them off. PostHog receives them in the United States. You can ask for access to what the developer holds about you or for it to be deleted, and you can complain to your data protection authority.</p>
-<p>At each launch the app asks the App Store for the country of your account and whether this is a test version. If the App Store does not say within 5 seconds whether this is a test version, no statistics are sent during that launch. If it does not say the country, none are sent during that launch unless you have turned them on yourself. The switch can then be on although nothing is sent; a line next to it says so. While the app waits for the answer, up to 50 actions wait in memory. They are thrown away if statistics turn out to be off or the answer does not come.</p>
-<p>You can change this at any time in the app’s settings, under “Share usage statistics”, and the app works the same either way. When you turn statistics off where they were on by default, the app sends one last report that they were turned off; otherwise turning them off sends nothing. Nothing is sent from development builds, simulators, automated tests or TestFlight, or from a device marked not to be counted.</p>
+<p>At each launch the app asks the App Store for the country of your account. If the App Store does not answer, the app may send no statistics during that launch, even if the switch is on. A line next to the switch says so.</p>
+<p>You can change this at any time in the app’s settings, under “Share usage statistics”, and the app works the same either way. When you turn statistics off where they were on by default, the app sends one last report that they were turned off; otherwise turning them off sends nothing.</p>
 <ul>
   <li>What is sent: the app name, the name of the action, the app version, the date, and a random ID created on your device. The analytics service also receives the time of the action, where the Pro screen was opened from (for example, from the settings) and which plan was bought (monthly, yearly or lifetime). Actions are: opened the app, added food, used food up, cleared foods to make room under the free limit, showed the Pro screen, purchased, restored a purchase, asked for a rating, and turned statistics off. The first opening and the first showing of the Pro screen that are counted are also marked once</li>
   <li>What is never sent with them: names of food, how much or how many, dates on food, photos, receipts, what you said, your shopping list, your name, email address, advertising identifier (IDFA), Apple’s device identifiers, or location</li>
-  <li>The developer’s server (m.kurabedoki.com) keeps daily totals for each app and action, with no ID in them. To count how many people come back, it also keeps a scrambled (salted and hashed) form of the random ID with the dates it was first and last seen, and deletes it 400 days after it was last seen. These 400 days apply only to the developer’s server. It does not store your IP address</li>
-  <li>The analytics service PostHog (us.i.posthog.com) receives the random ID as it is, not scrambled, and stores it with each action. How long PostHog keeps the actions depends on the plan the developer has there, and it can delete them some time after that period has ended. PostHog sees your IP address when the app connects to it, but the app has it record 0.0.0.0 instead, and tells it not to work out a location</li>
+  <li>The developer’s server (m.kurabedoki.com) keeps daily totals for each app and action, with no ID in them. To count how many people come back, it also keeps a form of the random ID that cannot be turned back into it, with the dates it was first and last seen, and deletes it 400 days after it was last seen. These 400 days apply only to the developer’s server. It does not store your IP address</li>
+  <li>The analytics service PostHog (us.i.posthog.com) receives the random ID itself and stores it with each action. PostHog keeps the actions for the period set by its terms (up to 7 years, depending on the plan). Deletion can take some time after that period ends. PostHog sees your IP address when the app connects to it, but the app has it record 0.0.0.0 instead, and tells it not to work out a location</li>
   <li>The random ID is used only to count actions from the same device. It is not matched with your purchase records, other apps or other companies’ data and is not used for tracking or advertising</li>
 </ul>
 <p>Turning statistics off does not delete what was already sent. To ask about that, or to ask for it to be deleted, write to the email address under Contact. The app does not show the random ID, and the statistics have no name in them, so the developer usually cannot tell which of them came from your device and may not be able to delete them.</p>
@@ -104,6 +104,7 @@
   <li>A subscription renews by itself unless you cancel at least 24 hours before the current period ends. Your Apple Account is charged for each renewal</li>
   <li>You can manage or cancel a subscription at any time on your device in Settings &gt; your name &gt; Subscriptions. Deleting the app does not cancel it</li>
   <li>The one-time purchase does not renew. If you had a subscription before, cancel it yourself</li>
+  <li>To get your purchase back on a new or reset iPhone, sign in with the same Apple Account and tap “Restore purchases” on the Pro screen</li>
   <li>Refunds are handled by Apple under Apple’s rules</li>
 </ul>
 
