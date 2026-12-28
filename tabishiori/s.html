@@ -678,7 +678,7 @@ if (typeof module !== 'undefined') module.exports = Shiori;
 
   function about() {
     var p = el('p', 'about');
-    p.appendChild(document.createTextNode('iPhone アプリ「ぺたしおり」の旅のしおりを表示するページです。内容は、この URL を作った人が書いたものです（アプリの作者は内容を確かめていません）。旅の名前・行き先・時刻・メモは URL の中に入っていて、サーバーには保存していません。この URL を受け取った人は、同じ内容を見られます。'));
+    p.appendChild(document.createTextNode('iPhone アプリ「ぺたしおり」の旅のしおりを表示するページです。内容は、この URL を作った人が書いたものです。旅の名前・行き先・時刻・メモは、この URL の中だけに入っています。このページを開いても、内容がどこかへ送られることはありません。URL を受け取った人は、だれでも見られます。'));
     var a = el('a', '', 'プライバシーポリシー');
     a.href = './';
     p.appendChild(document.createTextNode(' '));
